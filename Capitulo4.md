@@ -114,6 +114,7 @@ Los wireframes de baja y media fidelidad fueron desarrollados en **Figma** tanto
 * Diagrama ilustrativo paso a paso en how-it-works-section.
 * Sección de transparencia institucional con about-team-section y opensource-section.
 
+![landing_page_wireframe.png](assets/readme/landing_page_wireframe.png)
 
 ### <a name="landing_page_mockup"></a>4.3.2. Landing Page Mock-up
 
@@ -122,6 +123,7 @@ Los mock-ups de alta fidelidad implementan la guía de estilos con contrastes co
 * **Catálogo de Planes (plan-selection):** Comparador de características entre el plan básico gratuito (Free) y los planes de pago (Familiar Plus y Familiar Premium).
 * **Sección de Contacto (contact-section):** Formulario directo para resolver dudas o solicitar pilotos institucionales.
 
+![landing_page.png](assets/readme/landing_page.png)
 
 ## <a name="web_applications_ux_ui_design"></a>4.4. Web Applications UX/UI Design
 
@@ -140,6 +142,7 @@ Diagraman el recorrido de pantallas con estados condicionales para las metas cr�
 2. **Definición de Zona Segura:** Apertura de CreateSafeZoneModalComponent → ingreso de nombre, coordenadas y radio en metros → persistencia (POST /api/v1/safe-zones) → renderizado del perímetro circular verde en el mapa Leaflet.
 3. **Gestión de Alertas de Riesgo:** Recepción de alerta automática por salida de zona segura (ZONE_EXIT) → visualización en AlertsViewComponent → inspección en AlertDetailModalComponent → cambio de estado (Atendida / Resuelta).
 
+![wireflow_diagram.png](./assets/readme/wireflow_diagram.png)
 
 ### <a name="web_applications_mockups"></a>4.4.3. Web Applications Mock-ups
 Los diseños finales implementados en la Web Application consolidan una interfaz serena en tonos verde bosque, blanco alabastro y coral:
