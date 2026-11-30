@@ -111,9 +111,9 @@ Para el desarrollo del AV1 (Sprint 1) cada participante del equipo realizó las 
 
 Para la entrega del avance 1, se procede a mostrar el análisis de colaboración, el cual representa el número de contribuciones realizadas en el repositorio del informe y los commits realizados en el repositorio a lo largo del periodo del avance
 
-<div align="center"><img src="../assets/readme/sprint/ci_av1.png" width ="100%"></div>
+<div align="center"><img src="/assets/readme/sprint/ci_av1.png" width ="100%"></div>
 
-<div align="center"><img src="../assets/readme/sprint/commits_av1.png" width ="100%"></div>
+<div align="center"><img src="/assets/readme/sprint/commits_av1.png" width ="100%"></div>
 
 ## **TB1**
 Para el desarrollo del TB1 (Sprint 2) cada participante del equipo realizó las siguientes tareas:
@@ -128,9 +128,9 @@ Storming. Configuración base del repositorio Angular, arquitectura standalone, 
 
 Para la entrega del Trabajo 1, se procede a mostrar el análisis de colaboración, el cual representa el número de contribuciones realizadas en el repositorio del informe y los commits realizados en el repositorio a lo largo del periodo del avance
 
-<div align="center"><img src="../assets/readme/sprint/ci_tb1.png" width ="100%"></div>
+<div align="center"><img src="/assets/readme/sprint/ci_tb1.png" width ="100%"></div>
 
-<div align="center"><img src="../assets/readme/sprint/commits_tb1.png" width ="100%"></div>
+<div align="center"><img src="/assets/readme/sprint/commits_tb1.png" width ="100%"></div>
 
 ## **AV2**
 Para el desarrollo del AV2 (Sprint 3) cada participante del equipo realizó las siguientes tareas:
@@ -145,9 +145,9 @@ Para el desarrollo del AV2 (Sprint 3) cada participante del equipo realizó las 
 
 Para la entrega del Avance 2, se procede a mostrar el análisis de colaboración, el cual representa el número de contribuciones realizadas en el repositorio del informe y los commits realizados en el repositorio a lo largo del periodo del avance
 
-<div align="center"><img src="../assets/readme/sprint/ci_av2.png" width ="100%"></div>
+<div align="center"><img src="/assets/readme/sprint/ci_av2.png" width ="100%"></div>
 
-<div align="center"><img src="../assets/readme/sprint/commits_av3.png" width ="100%"></div>
+<div align="center"><img src="/assets/readme/sprint/commits_av3.png" width ="100%"></div>
 
 ## **TB2**
 Para el desarrollo del TB2 (Sprint 4) cada participante del equipo realizó las siguientes tareas:
@@ -161,9 +161,9 @@ Para el desarrollo del TB2 (Sprint 4) cada participante del equipo realizó las 
 
 Para la entrega del Trabajo 2, se procede a mostrar el análisis de colaboración, el cual representa el número de contribuciones realizadas en el repositorio del informe y los commits realizados en el repositorio a lo largo del periodo del avance
 
-<div align="center"><img src="../assets/readme/sprint/ci_tb2.png" width ="100%"></div>
+<div align="center"><img src="/assets/readme/sprint/ci_tb2.png" width ="100%"></div>
 
-<div align="center"><img src="../assets/readme/sprint/commits_tb2.png" width ="100%"></div>
+<div align="center"><img src="/assets/readme/sprint/commits_tb2.png" width ="100%"></div>
 
 <div style="page-break-after: always;"></div>
 
