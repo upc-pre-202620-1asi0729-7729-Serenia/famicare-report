@@ -933,7 +933,7 @@ El despliegue del Sprint 4 se realizó de esta manera:
 
 #### <a name="sprint_4_collab_insights"></a>5.2.4.8. Team Collaboration Insights during Sprint.
 
-Durante el Sprint 3, el equipo distribuyó el desarrollo del backend bajo una arquitectura modular por Bounded Contexts, asegurando que cada integrante liderara un dominio específico de principio a fin (modelo de dominio, persistencia JPA, servicios de aplicación, controladores REST e integración con Angular).
+Durante el Sprint 4, el equipo distribuyó el desarrollo del backend bajo una arquitectura modular por Landing Page, Bounded Contexts y Front/Back.
 
 ![tci_sprint4.png](assets/readme/sprint/tci_sprint4.png)
 
