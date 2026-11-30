@@ -946,3 +946,138 @@ Durante el Sprint 4, el equipo distribuyó el desarrollo del backend bajo una ar
 | JuanSEstupinan | Estupiñan Olortegui, Juan Sebastián |
 | PieroR29 | Razuri Ucañan, Piero Alejandro |
 | KazeKesh | Yauri Barrios, Antony David |
+
+## 5.3. Validation Interviews
+Con la Landing Page y Aplicación de FamiCare desplegadas, hemos diseñado estas preguntas para las entrevistas de validación que haremos a nuestros usuarios mientras prueban un prototipo.
+
+### 5.3.1. Diseño de entrevistas
+**1: Validación de la Landing Page**
+1.	¿Cuál es tu primera impresión de nuestra página web? 
+2.	¿Cómo visualizas el diseño de la página (colores, fuentes, etc.)? 
+3.	¿Qué tanta confianza te transmite nuestra página?
+4.	¿Crees que la información de la aplicación vertida en esta página es más que suficiente? 
+5.	En la escala de 1 al 10 ¿Cómo puntuarías la Landing Page?
+
+**Bloque 2: Validación de la Aplicación Web**
+**Segmento 1: Adulto mayor**
+
+-	Al mirar el Dashboard ¿Cómo ves la información que se proporciona?
+
+-	¿Qué opinas de la función de ubicación GPS y zonas seguras?
+
+-	¿Crees que tus cuidadores tendrán dificultades para seguir tu actividad en esta página?
+
+-	Del 1 al 10 ¿Qué tan útil es nuestra aplicación para usted?
+
+**Segmento 2: Cuidador**
+
+-	Al mirar el Dashboard ¿Cómo ves la información que se proporciona?
+
+-	¿Qué tan útil es para usted como cuidador(a) las funciones de nuestra aplicación?
+
+-	¿Qué le parecen las opciones para establecer, activar y desactivar zonas seguras?
+
+-	¿Cómo le ayudaría a diario a su cuidado de su adulto mayor?
+
+-	¿Qué le parece la función de invitar cuidadores para que puedan apoyar a el(la) adulto(a) mayor?
+
+-	Del 1 al 10 ¿Qué tan útil es para usted nuestra aplicación?
+
+### 5.3.2. Registro de entrevistas
+
+#### Segmento 1: Adulto mayor.
+**Entrevista 1**
+
+Betty
+
+**Enlace de la entrevista:** [https://shorturl.at/gUJeu](https://shorturl.at/gUJeu)
+
+**Resumen:**
+Aquí Betty considera que el landing page es legible, claro y bien estructurado, destacando la accesibilidad de sus planes y la facilidad para crear una red de apoyo familiar. Califica esta primera sección con un 9 sobre 10.
+Durante la demostración de web app, se presentan el rastreo GPS en tiempo real mediante la pulsera vinculada, las zonas seguras, el sistema de alertas ante salidas de zona o emergencias, la gestión de cuidadores y el monitoreo de actividad. Lo que más le llama la atención al entrevistado es la pulsera con ubicación en tiempo real, ya que le permitiría evitar extravíos y dar tranquilidad a sus hijos. Considera que los radios de las zonas seguras son adecuados, ve muy cómoda la propuesta incluso ante problemas de salud propios de la edad y afirma que la recomendaría a sus amistades. Tras conocer el funcionamiento completo de la plataforma y el dispositivo, el adulto mayor califica la aplicación con un 10 sobre 10.
+
+#### Segmento 2: Cuidador
+**Entrevista 1**
+
+Luciana E.
+
+**Enlace de la entrevista:** [https://shorturl.at/7dUML](https://shorturl.at/7dUML)
+
+**Resumen:**
+La cuidadora destaca que la paleta de colores resulta agradable, la tipografía y el tamaño de letra son cómodos y legibles, y la información se entiende con claridad. También considera que los precios de los planes son accesibles y rentables en relación con los beneficios ofrecidos. Califica esta primera sección con un 9 sobre 10. Durante el recorrido de la aplicación, se muestran el rastreo GPS en tiempo real, la configuración de zonas seguras (con nombre, dirección exacta y radio), el sistema de alertas clasificadas, el control de actividades y rutinas, y la red de cuidado para sumar a otros cuidadores o familiares. También resalta que la plataforma integra en un solo lugar todo lo que necesita para su labor diaria, brindándole mayor tranquilidad gracias a las zonas seguras y a la clasificación de alertas. Asimismo, valora positivamente la opción de invitar a familiares para distribuir roles y ampliar la protección del adulto mayor. Y tras conocer el funcionamiento completo de la aplicación, la cuidadora le otorga una calificación general de 9 sobre 10 y afirma que sin duda la usaría en su rutina diaria.
+
+### 5.3.3. Evaluaciones según heurísticas
+
+Esta sección contiene el proceso de evaluación de las sesiones de validación basado en heurísticas, considerando heurísticas de usabilidad, arquitectura de información e Inclusive Design. 
+
+#### UX Heuristics & Principles Evaluation
+
+**App a evaluar:**
+Famicare - Web Platform / Frontend y Landing Page
+
+**Tareas:**
+El alcance de esta evaluación incluye la revisión de la usabilidad de las siguientes tareas en FamiCare:
+1. Exploración inicial de propuesta de valor, planes y registro desde la Landing Page.
+2. Configuración inicial: asignación del perfil del adulto mayor y vinculación de la pulsera IoT mediante código.
+3. Monitoreo de ubicación GPS en tiempo real y creación/gestión de zonas seguras en el mapa.
+4. Identificación, filtrado y gestión de alertas en el Dashboard y en el Centro de alertas y eventos.
+5. Consulta de actividad/rutinas, administración de la Red de cuidado y verificación del plan de suscripción.
+
+**Escala de severidad:**
+Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
+
+| Nivel | Descripción |
+| :--- | :--- |
+| **1** | Problema superficial: puede ser fácilmente superado por el usuario o ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo. |
+| **2** | Problema menor: puede ocurrir un poco más frecuentemente o es un poco más difícil de superar para el usuario. Se le debería asignar una prioridad baja para el siguiente release. |
+| **3** | Problema mayor: ocurre frecuentemente o los usuarios no son capaces de resolverlos. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
+| **4** | Problema muy grave: un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
+
+**Resumen:**
+
+| # | Problema | Escala de severidad | Heurística/Principio violada(o) |
+| :--- | :--- | :--- | :--- |
+| 1 | Contradicción visual en el *Dashboard*: se muestra simultáneamente que el adulto mayor "está seguro" y una alerta activa de "Salida de zona segura". | 3 | Usability: Visibilidad del estado del sistema |
+| 2 | Flujo de *onboarding* fragmentado entre asignar adulto mayor y vincular pulsera, sumado a un campo de edad prellenado con un valor por defecto (`74`). | 3 | Usability: Prevención de errores / Eficiencia de uso |
+| 3 | Las alertas en el *Centro de alertas y eventos* omiten la fecha, la ubicación exacta del incidente y acciones rápidas de contacto directo. | 3 | Information Architecture: Is it usable? |
+| 4 | Inconsistencia de nombres y precios de suscripción entre la Landing Page y la aplicación. | 2 | Usability: Consistencia y estándares |
+| 5 | Al crear una *Zona segura*, el mapa queda oscurecido bajo el panel lateral, impidiendo previsualizar en tiempo real el alcance del radio en metros. | 2 | Usability: Relación entre el sistema y el mundo real |
+| 6 | Ausencia de controles de escalado tipográfico para adultos mayores y falta de exportación de reportes en el módulo de Alertas y eventos. | 2 | Usability: Flexibilidad y eficiencia de uso |
+
+**Descripción de Problemática:**
+
+**Problema 1: Contradicción de estado entre la tarjeta principal y el panel de alertas en el Dashboard.**
+-   **Severidad:** 3
+-   **Heurística violada:** Usabilidad - Visibilidad del estado del sistema
+-   **Problema:** En el Panel General (Inicio), el encabezado indica "Todo está tranquilo con Elena esta mañana" y la tarjeta de estado muestra en verde "Elena está segura — Dentro de la zona segura · Casa de Elena". Sin embargo, en la misma pantalla, el menú lateral marca una notificación pendiente en Alertas y la tarjeta inferior derecha muestra "Alerta reciente: Salida de zona segura — Requiere atención". Esta incoherencia visual puede generar confusión en el cuidador sobre si el adulto mayor realmente se encuentra a salvo o fuera de perímetro.
+-   **Recomendación:** Sincronizar el estado global del Dashboard con la cola de alertas sin resolver. Mientras exista una alerta crítica o de salida de zona en estado *Pendiente*, la tarjeta principal debe cambiar dinámicamente a un estado de advertencia o alerta activa hasta que el cuidador la marque como atendida.
+
+**Problema 2: Flujo de configuración inicial fragmentado y campo de edad prellenado por defecto.**
+-   **Severidad:** 3
+-   **Heurística violada:** Usabilidad - Prevención de errores / Eficiencia de uso
+-   **Problema:** Al ingresar por primera vez, el sistema exige asignar un adulto mayor y vincular una pulsera IoT para desbloquear el mapa y el monitoreo. Durante las pruebas, se observó que el formulario "Asignar adulto mayor" viene precargado con el valor 74 en el campo de edad en lugar de un placeholder, obligando a borrarlo manualmente para ingresar la edad real. Además, tras guardar el perfil, la interfaz redirige a Red de cuidado en vez de continuar automáticamente al paso de vinculación del dispositivo, obligando al usuario a buscar la pestaña Dispositivos por su cuenta.
+-   **Recomendación:** Dejar vacío el campo de edad usando un texto guía para evitar registros erróneos por omisión, e integrar ambos pasos en un asistente guiado (*wizard* de 2 pasos: 1. Perfil del adulto mayor → 2. Vincular pulsera IoT) coherente con los tres pasos prometidos en la Landing Page.
+
+**Problema 3: Falta de contexto espacio-temporal y acciones rápidas en el listado de alertas.**
+-   **Severidad:** 3
+-   **Heurística violada:** Arquitectura de la Información - Is it usable?
+-   **Problema:** Aunque la cuidadora entrevistada valoró positivamente la clasificación por categorías (Emergencias SOS, Salida de zona, Batería baja, Inactividad), cada registro en Alertas y eventos muestra únicamente el título, una descripción genérica ("El adulto mayor salió de la zona segura 'Casa'") y la hora (01:13 p. m.), sin indicar la fecha, la dirección exacta o distancia fuera del perímetro, ni ofrecer botones de respuesta rápida para llamar al adulto mayor o notificar a los demás integrantes de la red de cuidado.
+-   **Recomendación:** Enriquecer la tarjeta de cada alerta incluyendo fecha completa, dirección aproximada de detección y un botón de acción rápida (ej. "Llamar" o "Avisar a red de cuidado") junto a "Ver detalle", reduciendo los clics necesarios en situaciones de urgencia.
+
+**Problema 4: Inconsistencia de nomenclatura y tarifas entre la Landing Page y la aplicación web.**
+-   **Severidad:** 2
+-   **Heurística violada:** Usabilidad - Consistencia y estándares
+-   **Problema:** En la Landing Page, la tabla de precios presenta tres opciones: Plan Free, Plan Plus y Plan Premium. No obstante, dentro de la aplicación web, tanto la barra lateral como la vista Cuenta y suscripción muestran el plan activo bajo el nombre Familiar Plus (10 cuidadores) con una tarifa de S/ 18.99/mes, generando discrepancia en nombre y monto respecto a lo ofertado antes del registro.
+-   **Recomendación:** Estandarizar el catálogo de planes y precios desde una única fuente de datos compartida entre la Landing Page y el módulo de suscripciones de la aplicación para garantizar exactitud comercial y confianza del usuario.
+
+**Problema 5: Previsualización oculta del perímetro en el mapa al configurar zonas seguras.**
+-   **Severidad:** 2
+-   **Heurística violada:** Usabilidad - Relación entre el sistema y el mundo real
+-   **Problema:** Durante la entrevista con el adulto mayor, surgió la duda sobre si los radios configurados (180 m o 300 m) resultaban demasiado cortos en relación con las calles reales del entorno. Al abrir el panel lateral *"Crear zona segura"*, el mapa de fondo queda cubierto por una capa oscura semiopaca y el círculo de cobertura no se actualiza visualmente sobre las manzanas mientras el usuario ajusta el deslizador de radio.
+-   **Recomendación:** Eliminar el oscurecimiento del mapa cuando el panel lateral de creación/edición de zonas seguras esté abierto y renderizar dinámicamente el círculo verde del radio en tiempo real sobre el mapa conforme se ingresa la dirección o se desliza la distancia en metros.
+
+**Problema 6: Falta de ajustes de accesibilidad tipográfica y asimetría en exportación de datos.**
+-   **Severidad:** 2
+-   **Heurística violada:** Usabilidad - Flexibilidad y eficiencia de uso
+-   **Problema:** Si bien ambos entrevistados encontraron legible la Landing Page, dentro de la aplicación web los indicadores técnicos secundarios (coordenadas GPS, última sincronización, nivel de sensibilidad y estados de tarjetas) emplean tipografía pequeña de bajo contraste, y el menú lateral solo ofrece cambio de tema e idioma, sin controles de tamaño de letra pensados para adultos mayores o cuidadores con presbicia. Asimismo, mientras Actividad y salud incorpora un botón "Exportar PDF", el Centro de alertas y eventos carece de exportación de historial.
+-   **Recomendación:** Añadir un selector de tamaño de fuente accesible en el perfil o barra lateral y habilitar un botón "Exportar historial (PDF/CSV)" en Alertas y eventos para que las familias y cuidadores puedan compartir registros de incidentes con personal médico.
