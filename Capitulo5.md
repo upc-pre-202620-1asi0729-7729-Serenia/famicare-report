@@ -226,6 +226,9 @@ de cuentas y la creación de la red de cuidado dentro de la solución.
 A continuación, se presentan capturas de las principales vistas implementadas durante
 el Sprint, mostrando la navegación y ejecución de las funcionalidades desarrolladas.
 
+### Landing Page
+![landing_page.png](assets/readme/sprint/landing_page.png)
+
 ### Registro de cuidador administrador
 La vista permite al cuidador administrador ingresar sus datos personales y credenciales
 para crear una cuenta dentro de la plataforma.
@@ -306,6 +309,8 @@ Durante el Sprint 1, el equipo trabajó colaborativamente en la implementación 
 las funcionalidades relacionadas con la gestión inicial de cuentas y la red de
 cuidado de FamiCare. Las actividades fueron distribuidas entre los integrantes
 considerando las tareas definidas en el Sprint Backlog.
+
+![tci_sprint1.png](assets/readme/sprint/tci_sprint1.png)
 
 ### Actividades realizadas por los integrantes
 
@@ -582,6 +587,8 @@ Las funcionalidades de la aplicación principal fueron desarrolladas y validadas
 
 Durante el Sprint 2, el equipo trabajó colaborativamente en la implementación de las funcionalidades relacionadas con el monitoreo y seguridad del adulto mayor. Las actividades fueron distribuidas entre los integrantes considerando las tareas definidas en el Sprint Backlog.
 
+![tci_sprint2.png](assets/readme/sprint/tci_sprint2.png)
+
 ### Actividades realizadas por los integrantes
 
 | Alumno                              | Actividad                                                                                                                                         |
@@ -620,7 +627,7 @@ La utilización del control de versiones permitió mantener los cambios organiza
 | Location | Teams |
 | Prepared By | Estupiñan Olortegui, Juan Sebastián U202223405 |
 | Attendees (to planning meeting) | Arroyo Gonzales, Emily Juliette U202311469<br/>Atoche Gonzales, Nicolas Fernando U20241d317<br/>Estupiñan Olortegui, Juan Sebastián U202223405<br/>Razuri Ucañan, Piero Alejandro U202211245<br/>Yauri Barrios, Antony David U202214499 |
-| Previous Sprint Review Summary | Durante el Sprint 2 se completaron las vistas de monitoreo, zonas seguras, alertas, red de cuidado, dispositivos y suscripciones en la Web Application operando sobre almacenamiento local, además del deployment de la Landing Page en GitHub Pages. |
+| Previous Sprint Review Summary | Durante el Sprint 2 se completaron las vistas de monitoreo, zonas seguras, alertas, red de cuidado, dispositivos y suscripciones en la Web Application operando sobre almacenamiento local, además del deployment de la Landing Page en GitHub Pages. Y realizamos una nueva imagen al Frontend |
 | Previous Sprint Retrospective Summary | El equipo validó el flujo visual completo de la Web Application, identificando como prioridad crítica para el Sprint 3 la construcción de los servicios RESTful backend con arquitectura Domain-Driven Design (DDD), la persistencia en una base de datos PostgreSQL en la nube (Render) y la conexión real entre Angular y Spring Boot. |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Implementar el backend RESTful de FamiCare bajo arquitectura Domain-Driven Design (DDD) en Spring Boot con persistencia en Render para los bounded contexts de IoT, Monitor, Zones, Care y Subscriptions, e integrar la Web Application en Angular con los endpoints reales del servidor. |
@@ -676,6 +683,15 @@ Durante la revisión del Sprint 3 se validó la ejecución integrada **Frontend 
    * Envío de telemetría LOCATION dentro del radio seguido de una lectura fuera del perímetro, disparando automáticamente Safe Zone Exited Event y generando una alerta WARNING visible en el panel de Alertas y persistida en PostgreSQL.
 5. **Verificación de Tráfico HTTP en Navegador:** Validación mediante las herramientas de desarrollo (Network -> Fetch/XHR) confirmando respuestas 200 OK, 201 Created y 204 No Content desde http://localhost:8080/api/v1/.
 
+### Capturas de evidencia de ejecución (Nuevo Frontend)
+  ![dashboard](assets/readme/sprint/dashboard.png)
+  ![location](assets/readme/sprint/location.png)
+  ![safe_zones](assets/readme/sprint/safe-zones.png)
+  ![alerts](assets/readme/sprint/alerts.png)
+  ![network](assets/readme/sprint/elena.png)
+  ![activity](assets/readme/sprint/activity.png)
+  ![devices](assets/readme/sprint/devices.png)
+  
 ### Capturas de evidencia de ejecución (Swagger UI, Frontend conectado y PostgreSQL en Render)
 
 * **Ejecución de endpoints y flujo reactivo en Swagger UI (http://localhost:8080/swagger-ui/index.html):**
@@ -771,6 +787,8 @@ Durante el Sprint 3 se realizó el aprovisionamiento y despliegue de la **base d
 
 Durante el Sprint 3, el equipo distribuyó el desarrollo del backend bajo una arquitectura modular por Bounded Contexts, asegurando que cada integrante liderara un dominio específico de principio a fin (modelo de dominio, persistencia JPA, servicios de aplicación, controladores REST e integración con Angular).
 
+![tci_sprint3.png](assets/readme/sprint/tci_sprint3.png)
+
 ### Actividades realizadas por los integrantes
 
 | Alumno | Bounded Context Asignado | Actividad Realizada |
@@ -790,6 +808,134 @@ El desarrollo se gestionó en dos repositorios independientes: Famicare-Backend 
 | Landing Page | [Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) |
 | Web Services (RESTful API — DDD) | [Famicare-Backend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend) |
 | Frontend Web Applications | [famicare-app-frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/famicare-app-frontend) |
+
+### Identificación de integrantes
+
+| Username (GitHub) | Nombre |
+| :--- | :--- |
+| Em2920 | Arroyo Gonzales, Emily Juliette |
+| THECOMAX | Atoche Gonzales, Nicolas Fernando |
+| JuanSEstupinan | Estupiñan Olortegui, Juan Sebastián |
+| PieroR29 | Razuri Ucañan, Piero Alejandro |
+| KazeKesh | Yauri Barrios, Antony David |
+
+### <a name="sprint_4"></a>5.2.4. Sprint 4
+
+#### <a name="sprint_4_planning"></a>5.2.4.1. Sprint Planning 4.
+
+| Sprint # | Sprint 4 |
+| :--- | :--- |
+| **Sprint Planning Background** | |
+| Date | 2026-11-14 |
+| Time | 6:32 PM |
+| Location | Discord |
+| Prepared By | Estupiñan Olortegui, Juan Sebastián U202223405 |
+| Attendees (to planning meeting) | Arroyo Gonzales, Emily Juliette U202311469<br/>Atoche Gonzales, Nicolas Fernando U20241d317<br/>Estupiñan Olortegui, Juan Sebastián U202223405<br/>Razuri Ucañan, Piero Alejandro U202211245<br/>Yauri Barrios, Antony David U202214499 |
+| Previous Sprint Review Summary | Durante el Sprint 3, logramos realizar con éxito los bounded context operativos en el Backend usando Swagger UI, y logramos conectarlo al Frontend para que tenga la conexión. También hemos renovado la plataforma de Frontend con un diseño más simple, limpio y fácil de manejar, lo que nos permitió rapidamente hacer las respectivas conexiones con Platform sin complicaciones. |
+| Previous Sprint Retrospective Summary | El equipo completó los bounded contexts principales del backend (IoT, Monitor, Zones, Care y Subscriptions) e integró los endpoints iniciales en Angular, identificando como prioridad crítica para el Sprint 4 la implementación completa del contexto de seguridad IAM, la asignación dinámica de adultos mayores y dispositivos IoT por cuenta y la configuración de CORS. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | Implementar el bounded context de IAM con Spring Security y JWT como el registro, inicio de sesión, edición de perfil y refresco de token, completar las historias de historial de ubicación, reportes de actividad, revocación de colaboradores y gestión de suscripciones, habilitar los flujos de onboarding dinámico de adulto mayor y dispositivos IoT en Angular, y desplegar la solución completa en la nube con el Backend Dockerizado en Render con PostgreSQL y Frontend en GitHub Pages. |
+| Sprint 4 Velocity | 34 |
+| Sum of Story Points | 34 |
+
+
+#### <a name="sprint_4_leaders"></a>5.2.4.2. Aspect Leaders and Collaborators.
+
+| Team Member | GitHub Username | Landing Page | Web Application | Web Platform | Documentation Context |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Arroyo Gonzales, Emily Juliette | [Em2920](https://github.com/Em2920) | C | C | C | L |
+| Atoche Gonzales, Nicolas Fernando | [THECOMAX](https://github.com/THECOMAX) | L | C | C | C |
+| Estupiñan Olortegui, Juan Sebastián | [JuanSEstupinan](https://github.com/JuanSEstupinan) | C | L | C | C |
+| Razuri Ucañan, Piero Alejandro | [PieroR29](https://github.com/PieroR29) | C | C | C | L |
+| Yauri Barrios, Antony David | [KazeKesh](https://github.com/KazeKesh) | C | C | L | C |
+
+
+#### <a name="sprint_3_backlog"></a>5.2.4.3. Sprint Backlog 4.
+
+A continuación, se detallan las User Stories priorizadas y las tareas asociadas:
+![trello_4.png](assets/readme/sprint/trello_4.png)
+
+Para este Sprint Backlog, se utilizó la herramienta de Trello para asignar las tareas a cada integrante: https://trello.com/b/ZprZeUqb/sprint-backlog-4
+
+| US Id | Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---|---|---|
+| US-01 | Registro de cuidador administrador | T-01 | Registro de usuarios | Registro de cuenta de cuidador administrador con validación de correo único | 1 | Juan Estupiñan | Done |
+| US-02 | Inicio de sesión | T-02 | Inicio de sesión | Autenticación con correo y contraseña mediante token JWT | 1 | Nicolas Atoche | Done |
+| US-02 | Inicio de sesión | T-03 | Cierre de sesión | Cierre de sesión desde el menú de perfil del sidebar y limpieza de sesión | 1 | Antony Yauri | Done |
+| US-01 | Registro de cuidador administrador | T-04 | Gestión de perfil de usuario | Edición de datos personales y credenciales del cuidador mediante modal y API | 1 | Piero Razuri | Done |
+| US-19 | Activar suscripción | T-05 | Selección de plan de suscripción | Estado inicial en Plan Free y selección/activación de plan de suscripción | 1 | Emily Arroyo | Done |
+
+
+#### <a name="sprint_3_dev_evidence"></a>5.2.4.4. Development Evidence for Sprint Review.
+
+| Repository | Branch | Commit Ids | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|------------|----------------|---------------------|---------------------|
+| famicare-backend | feature/backend-desplegado | 42f4963 | chore(deploy): add Dockerfile and environment variables for Render deployment |  | 29/11/2026 |
+| famicare-backend | feature/iam-new-features | 9b9be3c | feat(iam): implement user profile update command and token refresh |  | 29/11/2026 |
+| famicare-backend | feature/iam-user-domain | 33b0457 | feat(iam): implement user aggregate and jpa repositories |  | 29/11/2026 |
+| famicare-backend | feature/bounded-iam | 8bbc55a | feat(iam): implement bcrypt hashing service and spring user details service |  | 29/11/2026 |
+| famicare-backend | feature/iam-rest-resources | fd433ba | feat(iam): expose authentication and user rest endpoints |  | 28/11/2026 |
+| famicare-backend | feature/iam-rest-resources | c7ae624 | feat(iam): add user assemblers |  | 28/11/2026 |
+| famicare-backend | feature/iam-rest-resources | 7cb0ce4 | feat(iam): add sign-up and sign-in assemblers |  | 28/11/2026 |
+| famicare-backend | feature/iam-infrastructure-jwt | 2def903 | feat(iam): configure stateless spring security filter chain and bearer openapi |  | 28/11/2026 |
+| famicare-backend | feature/iam-infrastructure-jwt | 9c541f4 | feat(iam): implement jwt validation service |  | 28/11/2026 |
+| famicare-backend | feature/bounded-iam | 29725fd | feat(iam): define user and role application service contracts |  | 28/11/2026 |
+| famicare-backend | feature/bounded-iam | d2cc4b5 | feat(iam): add sign-up, sign-in and password reset commands, queries and events |  | 28/11/2026 |
+
+#### <a name="sprint_4_exec_evidence"></a>5.2.4.5. Execution Evidence for Sprint Review.
+
+Aquí se presentan evidencias de la ejecución de los componentes desarrollados durante el Sprint 4.
+
+**Landing Page - Sección principal**
+![landing_main.png](assets/readme/sprint/landing_main.png)
+
+**Landing Page - Sección informativa**
+![landing_screens.png](assets/readme/sprint/landing_screens.png)
+
+**Landing Page - Sección de Planes**
+![landing_plans.png](assets/readme/sprint/landing_plans.png)
+
+**Landing Page - Sección de About the Team**
+![landing_team.png](assets/readme/sprint/landing_team.png)
+
+**Web App Dashboard**
+![dashboard.png](assets/readme/sprint/dashboard.png)
+
+**Web App Sign-in**
+![web_login.png](assets/readme/sprint/web_login.png)
+
+**Web App Sign-up**
+![web_signup.png](assets/readme/sprint/web_signup.png)
+
+**Endpoint de Autenticación (IAM) en Swagger**
+![swagger_auth.png](assets/readme/sprint/swagger_auth.png)
+
+#### <a name="sprint_4_services_docs"></a>5.2.4.6. Services Documentation Evidence for Sprint Review.
+Durante el Sprint 4, se consolidó la documentación de los Web Services utilizando OpenAPI (Swagger). El alcance de este Sprint comprendió la documentación de los endpoints de los Bounded Contexts del backend. La documentación se encuentra desplegada y accesible públicamente a través de la interfaz Swagger UI del servicio desplegado en Render.
+
+La especificación OpenAPI completa puede consultarse en los siguientes enlaces:
+
+- **Swagger UI (documentación):** [https://famicare-backend.onrender.com/swagger-ui/index.html](https://famicare-backend.onrender.com/swagger-ui/index.html)
+- **Especificación OpenAPI (JSON):** [https://famicare-backend.onrender.com/api-docs](https://famicare-backend.onrender.com/api-docs)
+
+En cuanto a la arquitectura de Web Services, esta se mantuvo estable conforme a la documentación Swagger detallada en el Sprint 3, enfocándose los esfuerzos en el consumo de dichas APIs desde el Frontend.
+
+#### <a name="sprint_4_deployment_evidence"></a>5.2.4.7. Software Deployment Evidence for Sprint Review.
+
+El despliegue del Sprint 4 se realizó de esta manera:
+
+| Componente | Proveedor | Tecnología | URL |
+|---|---|---|---|
+| Web Services (Backend) | Render | Docker · ASP.NET Core | https://famicare-backend.onrender.com/swagger-ui/ |
+| Web Application (Frontend) | GitHub Pages | Angular | https://shorturl.at/rmyEY |
+| Base de datos | Render | PostgreSQL | Conexión privada |
+| Landing Page | GitHub Pages | GitHub Pages | https://upc-pre-202620-1asi0729-7729-serenia.github.io/Famicare-Landing-Page/ |
+
+#### <a name="sprint_4_collab_insights"></a>5.2.4.8. Team Collaboration Insights during Sprint.
+
+Durante el Sprint 3, el equipo distribuyó el desarrollo del backend bajo una arquitectura modular por Bounded Contexts, asegurando que cada integrante liderara un dominio específico de principio a fin (modelo de dominio, persistencia JPA, servicios de aplicación, controladores REST e integración con Angular).
+
+![tci_sprint4.png](assets/readme/sprint/tci_sprint4.png)
 
 ### Identificación de integrantes
 
