@@ -79,6 +79,11 @@
 | 3.3 | 12/11/2026 | Estupiñan Olortegui, Juan Sebastian | Implementación del Bounded Context Monitor, despliegue de PostgreSQL en Render e integración REST de alertas y tracking en Angular. |
 | 3.4 | 13/11/2026 | Estupiñan Olortegui, Juan Sebastian | Implementación del Bounded Context Care e integración de invitaciones de cuidadores en el frontend. |
 | 3.5 | 13/11/2026 | Estupiñan Olortegui, Juan Sebastian | Documentación del Sprint 3 en el Capítulo 5, Glosario y Conclusiones para AV2. |
+| 3.6 | 15/11/2026 | Estupiñan Olortegui, Juan Sebastian | Evidencias de despliegue de Backend y Frontend en Render, además de evidencia de nuevo frontend |
+| 3.7 | 18/11/2026 | Razuri Ucañan, Piero Alejandro | Diseño de modelo Trello |
+| 3.8 | 25/11/2026 | Arroyo Gonzales, Emily Juliette | Realización de Sprint Goal |
+| 3.9 | 26/11/2026 | Atoche Gonzales, Nicolas Fernando | Implementación de los avances de Web App y Backend |
+| 4.0 | 28/11/2026 | Yauri Barrios, Antony David | Desarrollo continuo de avances de User Stories |
 
 
 <div style="page-break-after: always;"></div>
@@ -93,8 +98,41 @@
 	 [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/famicare-app-frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/famicare-app-frontend)
 - Enlace del Backend:
 	 [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend)
+  
+## **AV1**
+Para el desarrollo del AV1 (Sprint 1) cada participante del equipo realizó las siguientes tareas:
+| Integrante                            | Tareas Realizadas                                                      |
+|---------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Arroyo Gonzales, Emily Juliette	 | Realización del Lean UX Canvas y User Personas |
+| Atoche Gonzales, Nicolas Fernando   | Realización del Impact Mapping y Product Backlog |
+| Estupiñan Olortegui, Juan Sebastián         | Realización de entrevistas del segmento 1 y Evento Commands  |                                  
+| Yauri Barrios, Antony David         | Realización de Entrevistas del segmento 2  |
+| Razuri Ucañan, Piero Alejandro      | Diseñar introducción a la startup y problemática, organización de reuniones, entrevista segmento 1  |
 
-**AV2**
+Para la entrega del avance 1, se procede a mostrar el análisis de colaboración, el cual representa el número de contribuciones realizadas en el repositorio del informe y los commits realizados en el repositorio a lo largo del periodo del avance
+
+<div align="center"><img src="../assets/readme/sprint/ci_av1.png" width ="100%"></div>
+
+<div align="center"><img src="../assets/readme/sprint/commits_av1.png" width ="100%"></div>
+
+## **TB1**
+Para el desarrollo del TB1 (Sprint 2) cada participante del equipo realizó las siguientes tareas:
+| Integrante                            | Tareas Realizadas                                                      |
+|---------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Arroyo Gonzales, Emily Juliette	 | Desarrollo del Lean UX Process: Problem Statements, Assumptions, Hypothesis Statements y Lean UX Canvas. Construcción de User Personas en UXpressia para ambos segmentos objetivo. Elaboración del Empathy Mapping y definición de la User Task Matrix. Definición de la guía de estilos visuales y paleta en material-theme.scss |
+| Atoche Gonzales, Nicolas Fernando   | Elaboración del Análisis Competitivo y matriz SWOT frente a Life360, AngelSense y GCare. Construcción del Impact Mapping y estructuración del Product Backlog priorizado por Story Points. Definición de la arquitectura de información. Implementación frontend en Angular |
+| Estupiñan Olortegui, Juan Sebastián         | Conducción, grabación y análisis de la entrevista al Segmento 2. Modelado del Big Picture Event 
+Storming. Configuración base del repositorio Angular, arquitectura standalone, dependencias e integración continua en Vercel.  |                                  
+| Yauri Barrios, Antony David         | Conducción y registro audiovisual de la entrevista al Segmento 2. Mapeo del Customer Journey Map para ambos segmentos en UXpressia. Especificación formal de las Historias de Usuario bajo criterios de aceptación Gherkin. Implementación frontend en Angular de los componentes modulares. Aseguramiento del diseño responsive y revisión de Pull Requests en GitHub.  |
+| Razuri Ucañan, Piero Alejandro      | Redacción del perfil de la startup, misión, visión y formulación de la problemática. Conducción y registro audiovisual de la entrevista al Segmento 1. Organización de sesiones de equipo y actas de coordinación. Diseño de wireframes preliminares en Figma para el Landing Page.  |
+
+Para la entrega del Trabajo 1, se procede a mostrar el análisis de colaboración, el cual representa el número de contribuciones realizadas en el repositorio del informe y los commits realizados en el repositorio a lo largo del periodo del avance
+
+<div align="center"><img src="../assets/readme/sprint/ci_tb1.png" width ="100%"></div>
+
+<div align="center"><img src="../assets/readme/sprint/commits_tb1.png" width ="100%"></div>
+
+## **AV2**
 Para el desarrollo del AV2 (Sprint 3) cada participante del equipo realizó las siguientes tareas:
 
 | Integrante                            | Tareas Realizadas                                                      |
@@ -104,6 +142,28 @@ Para el desarrollo del AV2 (Sprint 3) cada participante del equipo realizó las 
 | Estupiñan Olortegui, Juan Sebastián         | Implementación del Bounded Context Monitor en Spring Boot. Aprovisionamiento y configuración SSL de PostgreSQL en Render. Migración de Alerts Store y Monitoring Store a Http Client en Angular, actualización del Capítulo 4, documentación del Sprint 3 en el Capítulo 5, Glosario y Conclusiones. |                                  
 | Estupiñan Olortegui, Juan Sebastián        | Implementación del Bounded Context care en Spring Boot. Integración de Care Network Store, Invite Caregiver Modal Component y CareNetworkViewComponent con los endpoints reales de invitación, aceptación y revocación de acceso. |
 | Yauri Barrios, Antony David         | Implementación del Bounded Context zones en Spring Boot. Validación end-to-end del flujo de geocercas y alertas. |
+
+Para la entrega del Avance 2, se procede a mostrar el análisis de colaboración, el cual representa el número de contribuciones realizadas en el repositorio del informe y los commits realizados en el repositorio a lo largo del periodo del avance
+
+<div align="center"><img src="../assets/readme/sprint/ci_av2.png" width ="100%"></div>
+
+<div align="center"><img src="../assets/readme/sprint/commits_av3.png" width ="100%"></div>
+
+## **TB2**
+Para el desarrollo del TB2 (Sprint 4) cada participante del equipo realizó las siguientes tareas:
+| Integrante                            | Tareas Realizadas                                                      |
+|---------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Arroyo Gonzales, Emily Juliette	 | Realización de los assemblers y repositorios de JPA para IAM |
+| Atoche Gonzales, Nicolas Fernando   | Realización de eventos, queries y comandos para Inicio de sesión y Registro |
+| Estupiñan Olortegui, Juan Sebastián         | Realización de infraestrucutra de JWT y servicios de validación, además de creación de tokens para perfiles y despliegue de backend, con conexión con frontend  | 
+| Yauri Barrios, Antony David         | Implementación de servicio de Hashing BCrypt y servicio de Spring para User Details, servicios de comando de autenticación, roles y mensajes en EN y ES  |
+| Razuri Ucañan, Piero Alejandro      | Implementación de Resources REST para inicio de sesión y registro, assemblers y endpoints.  |
+
+Para la entrega del Trabajo 2, se procede a mostrar el análisis de colaboración, el cual representa el número de contribuciones realizadas en el repositorio del informe y los commits realizados en el repositorio a lo largo del periodo del avance
+
+<div align="center"><img src="../assets/readme/sprint/ci_tb2.png" width ="100%"></div>
+
+<div align="center"><img src="../assets/readme/sprint/commits_tb2.png" width ="100%"></div>
 
 <div style="page-break-after: always;"></div>
 
@@ -205,6 +265,15 @@ Para el desarrollo del AV2 (Sprint 3) cada participante del equipo realizó las 
             - [5.2.3.6. Services Documentation Evidence for Sprint Review](Capitulo5.md#sprint_3_services_docs)
             - [5.2.3.7. Software Deployment Evidence for Sprint Review](Capitulo5.md#sprint_3_deployment_evidence)
             - [5.2.3.8. Team Collaboration Insights during Sprint](Capitulo5.md#sprint_3_collab_insights)
+        - [5.2.4. Sprint 4](Capitulo5.md#sprint_4)
+            - [5.2.3.1. Sprint Planning 4](Capitulo5.md#sprint_4_planning)
+            - [5.2.3.2. Aspect Leaders and Collaborators](Capitulo5.md#sprint_4_leaders)
+            - [5.2.3.3. Sprint Backlog 4](Capitulo5.md#sprint_4_backlog)
+            - [5.2.3.4. Development Evidence for Sprint Review](Capitulo5.md#sprint_4_dev_evidence)
+            - [5.2.3.5. Execution Evidence for Sprint Review](Capitulo5.md#sprint_4_exec_evidence)
+            - [5.2.3.6. Services Documentation Evidence for Sprint Review](Capitulo5.md#sprint_4_services_docs)
+            - [5.2.3.7. Software Deployment Evidence for Sprint Review](Capitulo5.md#sprint_4_deployment_evidence)
+            - [5.2.3.8. Team Collaboration Insights during Sprint](Capitulo5.md#sprint_4_collab_insights)
 - [Conclusiones](Conclusiones.md#conclusiones)
     - [Conclusiones y recomendaciones](Conclusiones.md#conclusiones_recomendaciones)
 - [Bibliografía](Bibliografia.md#bibliografia)
