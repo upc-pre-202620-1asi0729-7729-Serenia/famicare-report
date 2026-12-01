@@ -155,7 +155,7 @@ Para la entrega del Avance 2, se procede a mostrar el análisis de colaboración
 
 <div align="center"><img src="/assets/readme/sprint/ci_av2.png" width ="100%"></div>
 
-<div align="center"><img src="/assets/readme/sprint/commits_av3.png" width ="100%"></div>
+<div align="center"><img src="/assets/readme/sprint/commits_av2.png" width ="100%"></div>
 
 ## **TB2**
 Para el desarrollo del TB2 (Sprint 4) cada participante del equipo realizó las siguientes tareas:
