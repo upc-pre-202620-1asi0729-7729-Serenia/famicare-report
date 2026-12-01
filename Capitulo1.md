@@ -130,7 +130,7 @@ Sabremos que hemos tenido éxito cuando observemos que los cuidadores consultan 
 
 ![LeanUXCanvas](./assets/readme/lean_ux_canvas.png)
 
-**Enlace al Lean UX Canvas:** [*Ver en Miro*](https://miro.com/app/board/uXjVHlTKtVk=/?share_link_id=862851859420)
+**Enlace al Lean UX Canvas:** [https://miro.com/app/board/uXjVHlTKtVk=/?share_link_id=862851859420](https://miro.com/app/board/uXjVHlTKtVk=/?share_link_id=862851859420)
 
 ## <a name="segmento_objetivo"></a>1.3 Segmento Objetivo
 

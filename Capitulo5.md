@@ -27,9 +27,9 @@ Los repositorios asociados a los productos desarrollados son los siguientes:
 
 | **Producto** | **URL del repositorio en GitHub** |
 |---|---|
-| Landing Page | [Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) |
-| Web Services (RESTful API — DDD) | [Famicare-Backend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend) |
-| Frontend Web Applications | [Famicare-Frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Frontend) |
+| Landing Page | [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) |
+| Web Services (RESTful API — DDD) | [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend) |
+| Frontend Web Applications | [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Frontend) |
 
 ### GitFlow
 
@@ -51,12 +51,12 @@ El proyecto establece convenciones de nomenclatura y estilo de código con el ob
 
 | Tecnología | Guía / referencia | Convenciones principales |
 |---|---|---|
-| HTML | [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) | Uso de HTML semántico, indentación consistente y atributos en minúsculas. |
-| CSS | [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) | Nombres descriptivos, organización consistente de estilos y uso de minúsculas. |
-| TypeScript | [Angular Style Guide](https://angular.dev/style-guide) | camelCase para variables y métodos, PascalCase para clases y componentes, nombres descriptivos en inglés. |
-| Java | [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) | camelCase para variables y métodos, PascalCase para clases e interfaces y nombres descriptivos en inglés. |
-| Gherkin | [Gherkin Reference](https://cucumber.io/docs/gherkin/reference/) | Estructuración de escenarios mediante Feature, Scenario, Given, When y Then. |
-| Spring Boot | [Spring Boot Documentation](https://docs.spring.io/spring-boot/) | Organización del proyecto mediante las convenciones y anotaciones proporcionadas por Spring Boot. |
+| HTML | [https://google.github.io/styleguide/htmlcssguide.html](https://google.github.io/styleguide/htmlcssguide.html) | Uso de HTML semántico, indentación consistente y atributos en minúsculas. |
+| CSS | [https://google.github.io/styleguide/htmlcssguide.html](https://google.github.io/styleguide/htmlcssguide.html) | Nombres descriptivos, organización consistente de estilos y uso de minúsculas. |
+| TypeScript | [https://angular.dev/style-guide](https://angular.dev/style-guide) | camelCase para variables y métodos, PascalCase para clases y componentes, nombres descriptivos en inglés. |
+| Java | [https://google.github.io/styleguide/javaguide.html](https://google.github.io/styleguide/javaguide.html) | camelCase para variables y métodos, PascalCase para clases e interfaces y nombres descriptivos en inglés. |
+| Gherkin | [https://cucumber.io/docs/gherkin/reference/](https://cucumber.io/docs/gherkin/reference/) | Estructuración de escenarios mediante Feature, Scenario, Given, When y Then. |
+| Spring Boot | [https://docs.spring.io/spring-boot/](https://docs.spring.io/spring-boot/) | Organización del proyecto mediante las convenciones y anotaciones proporcionadas por Spring Boot. |
 
 ### Naming Conventions
 
@@ -77,7 +77,7 @@ Actualmente, la solución contempla el despliegue de la **Landing Page** y la **
 
 ### Landing Page
 
-La Landing Page se encuentra alojada en el repositorio [Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) y su publicación se realiza mediante GitHub Pages.
+La Landing Page se encuentra alojada en el repositorio [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) y su publicación se realiza mediante GitHub Pages.
 
 Los pasos generales para realizar el despliegue son:
 
@@ -110,7 +110,7 @@ git push
 7. GitHub Pages genera y publica la versión disponible de la Landing Page mediante una URL pública.
 
 ### Frontend Web Application
-La Frontend Web Application se encuentra alojada en el repositorio [Famicare-Frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Frontend) y utiliza Angular y TypeScript para su desarrollo.
+La Frontend Web Application se encuentra alojada en el repositorio [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Frontend) y utiliza Angular y TypeScript para su desarrollo.
 
 Los pasos generales para realizar el despliegue son:
 
@@ -226,6 +226,9 @@ de cuentas y la creación de la red de cuidado dentro de la solución.
 A continuación, se presentan capturas de las principales vistas implementadas durante
 el Sprint, mostrando la navegación y ejecución de las funcionalidades desarrolladas.
 
+### Landing Page
+![landing_page.png](assets/readme/sprint/landing_page.png)
+
 ### Registro de cuidador administrador
 La vista permite al cuidador administrador ingresar sus datos personales y credenciales
 para crear una cuenta dentro de la plataforma.
@@ -246,7 +249,7 @@ perfil, ingresando la información solicitada por el sistema.
 El siguiente video presenta la ejecución y navegación de las funcionalidades desarrolladas
 durante el Sprint 1:
 
-[Video de demostracion.mp4](assets/readme/sprint/Video%20de%20demostracion.mp4)
+[https://shorturl.at/IAvps](https://shorturl.at/IAvps)
 
 #### <a name="sprint_1_services_docs"></a>5.2.1.6. Services Documentation Evidence for Sprint Review
 
@@ -306,6 +309,8 @@ Durante el Sprint 1, el equipo trabajó colaborativamente en la implementación 
 las funcionalidades relacionadas con la gestión inicial de cuentas y la red de
 cuidado de FamiCare. Las actividades fueron distribuidas entre los integrantes
 considerando las tareas definidas en el Sprint Backlog.
+
+![tci_sprint1.png](assets/readme/sprint/tci_sprint1.png)
 
 ### Actividades realizadas por los integrantes
 
@@ -582,6 +587,8 @@ Las funcionalidades de la aplicación principal fueron desarrolladas y validadas
 
 Durante el Sprint 2, el equipo trabajó colaborativamente en la implementación de las funcionalidades relacionadas con el monitoreo y seguridad del adulto mayor. Las actividades fueron distribuidas entre los integrantes considerando las tareas definidas en el Sprint Backlog.
 
+![tci_sprint2.png](assets/readme/sprint/tci_sprint2.png)
+
 ### Actividades realizadas por los integrantes
 
 | Alumno                              | Actividad                                                                                                                                         |
@@ -620,7 +627,7 @@ La utilización del control de versiones permitió mantener los cambios organiza
 | Location | Teams |
 | Prepared By | Estupiñan Olortegui, Juan Sebastián U202223405 |
 | Attendees (to planning meeting) | Arroyo Gonzales, Emily Juliette U202311469<br/>Atoche Gonzales, Nicolas Fernando U20241d317<br/>Estupiñan Olortegui, Juan Sebastián U202223405<br/>Razuri Ucañan, Piero Alejandro U202211245<br/>Yauri Barrios, Antony David U202214499 |
-| Previous Sprint Review Summary | Durante el Sprint 2 se completaron las vistas de monitoreo, zonas seguras, alertas, red de cuidado, dispositivos y suscripciones en la Web Application operando sobre almacenamiento local, además del deployment de la Landing Page en GitHub Pages. |
+| Previous Sprint Review Summary | Durante el Sprint 2 se completaron las vistas de monitoreo, zonas seguras, alertas, red de cuidado, dispositivos y suscripciones en la Web Application operando sobre almacenamiento local, además del deployment de la Landing Page en GitHub Pages. Y realizamos una nueva imagen al Frontend |
 | Previous Sprint Retrospective Summary | El equipo validó el flujo visual completo de la Web Application, identificando como prioridad crítica para el Sprint 3 la construcción de los servicios RESTful backend con arquitectura Domain-Driven Design (DDD), la persistencia en una base de datos PostgreSQL en la nube (Render) y la conexión real entre Angular y Spring Boot. |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Implementar el backend RESTful de FamiCare bajo arquitectura Domain-Driven Design (DDD) en Spring Boot con persistencia en Render para los bounded contexts de IoT, Monitor, Zones, Care y Subscriptions, e integrar la Web Application en Angular con los endpoints reales del servidor. |
@@ -676,6 +683,15 @@ Durante la revisión del Sprint 3 se validó la ejecución integrada **Frontend 
    * Envío de telemetría LOCATION dentro del radio seguido de una lectura fuera del perímetro, disparando automáticamente Safe Zone Exited Event y generando una alerta WARNING visible en el panel de Alertas y persistida en PostgreSQL.
 5. **Verificación de Tráfico HTTP en Navegador:** Validación mediante las herramientas de desarrollo (Network -> Fetch/XHR) confirmando respuestas 200 OK, 201 Created y 204 No Content desde http://localhost:8080/api/v1/.
 
+### Capturas de evidencia de ejecución (Nuevo Frontend)
+  ![dashboard](assets/readme/sprint/dashboard.png)
+  ![location](assets/readme/sprint/location.png)
+  ![safe_zones](assets/readme/sprint/safe-zones.png)
+  ![alerts](assets/readme/sprint/alerts.png)
+  ![network](assets/readme/sprint/elena.png)
+  ![activity](assets/readme/sprint/activity.png)
+  ![devices](assets/readme/sprint/devices.png)
+  
 ### Capturas de evidencia de ejecución (Swagger UI, Frontend conectado y PostgreSQL en Render)
 
 * **Ejecución de endpoints y flujo reactivo en Swagger UI (http://localhost:8080/swagger-ui/index.html):**
@@ -771,6 +787,8 @@ Durante el Sprint 3 se realizó el aprovisionamiento y despliegue de la **base d
 
 Durante el Sprint 3, el equipo distribuyó el desarrollo del backend bajo una arquitectura modular por Bounded Contexts, asegurando que cada integrante liderara un dominio específico de principio a fin (modelo de dominio, persistencia JPA, servicios de aplicación, controladores REST e integración con Angular).
 
+![tci_sprint3.png](assets/readme/sprint/tci_sprint3.png)
+
 ### Actividades realizadas por los integrantes
 
 | Alumno | Bounded Context Asignado | Actividad Realizada |
@@ -787,9 +805,9 @@ El desarrollo se gestionó en dos repositorios independientes: Famicare-Backend 
 
 | **Producto** | **URL del repositorio en GitHub** |
 |---|---|
-| Landing Page | [Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) |
-| Web Services (RESTful API — DDD) | [Famicare-Backend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend) |
-| Frontend Web Applications | [famicare-app-frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/famicare-app-frontend) |
+| Landing Page | [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) |
+| Web Services (RESTful API — DDD) | [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend) |
+| Frontend Web Applications | [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/famicare-app-frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/famicare-app-frontend) |
 
 ### Identificación de integrantes
 
@@ -800,3 +818,293 @@ El desarrollo se gestionó en dos repositorios independientes: Famicare-Backend 
 | JuanSEstupinan | Estupiñan Olortegui, Juan Sebastián |
 | PieroR29 | Razuri Ucañan, Piero Alejandro |
 | KazeKesh | Yauri Barrios, Antony David |
+
+### <a name="sprint_4"></a>5.2.4. Sprint 4
+
+#### <a name="sprint_4_planning"></a>5.2.4.1. Sprint Planning 4.
+
+| Sprint # | Sprint 4 |
+| :--- | :--- |
+| **Sprint Planning Background** | |
+| Date | 2026-11-14 |
+| Time | 6:32 PM |
+| Location | Discord |
+| Prepared By | Estupiñan Olortegui, Juan Sebastián U202223405 |
+| Attendees (to planning meeting) | Arroyo Gonzales, Emily Juliette U202311469<br/>Atoche Gonzales, Nicolas Fernando U20241d317<br/>Estupiñan Olortegui, Juan Sebastián U202223405<br/>Razuri Ucañan, Piero Alejandro U202211245<br/>Yauri Barrios, Antony David U202214499 |
+| Previous Sprint Review Summary | Durante el Sprint 3, logramos realizar con éxito los bounded context operativos en el Backend usando Swagger UI, y logramos conectarlo al Frontend para que tenga la conexión. También hemos renovado la plataforma de Frontend con un diseño más simple, limpio y fácil de manejar, lo que nos permitió rapidamente hacer las respectivas conexiones con Platform sin complicaciones. |
+| Previous Sprint Retrospective Summary | El equipo completó los bounded contexts principales del backend (IoT, Monitor, Zones, Care y Subscriptions) e integró los endpoints iniciales en Angular, identificando como prioridad crítica para el Sprint 4 la implementación completa del contexto de seguridad IAM, la asignación dinámica de adultos mayores y dispositivos IoT por cuenta y la configuración de CORS. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | Implementar el bounded context de IAM con Spring Security y JWT como el registro, inicio de sesión, edición de perfil y refresco de token, completar las historias de historial de ubicación, reportes de actividad, revocación de colaboradores y gestión de suscripciones, habilitar los flujos de onboarding dinámico de adulto mayor y dispositivos IoT en Angular, y desplegar la solución completa en la nube con el Backend Dockerizado en Render con PostgreSQL y Frontend en GitHub Pages. |
+| Sprint 4 Velocity | 34 |
+| Sum of Story Points | 34 |
+
+
+#### <a name="sprint_4_leaders"></a>5.2.4.2. Aspect Leaders and Collaborators.
+
+| Team Member | GitHub Username | Landing Page | Web Application | Web Platform | Documentation Context |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Arroyo Gonzales, Emily Juliette | [Em2920](https://github.com/Em2920) | C | C | C | L |
+| Atoche Gonzales, Nicolas Fernando | [THECOMAX](https://github.com/THECOMAX) | L | C | C | C |
+| Estupiñan Olortegui, Juan Sebastián | [JuanSEstupinan](https://github.com/JuanSEstupinan) | C | L | C | C |
+| Razuri Ucañan, Piero Alejandro | [PieroR29](https://github.com/PieroR29) | C | C | C | L |
+| Yauri Barrios, Antony David | [KazeKesh](https://github.com/KazeKesh) | C | C | L | C |
+
+
+#### <a name="sprint_3_backlog"></a>5.2.4.3. Sprint Backlog 4.
+
+A continuación, se detallan las User Stories priorizadas y las tareas asociadas:
+![trello_4.png](assets/readme/sprint/trello_4.png)
+
+Para este Sprint Backlog, se utilizó la herramienta de Trello para asignar las tareas a cada integrante: https://trello.com/b/ZprZeUqb/sprint-backlog-4
+
+| US Id | Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---|---|---|
+| US-01 | Registro de cuidador administrador | T-01 | Registro de usuarios | Registro de cuenta de cuidador administrador con validación de correo único | 1 | Juan Estupiñan | Done |
+| US-02 | Inicio de sesión | T-02 | Inicio de sesión | Autenticación con correo y contraseña mediante token JWT | 1 | Nicolas Atoche | Done |
+| US-02 | Inicio de sesión | T-03 | Cierre de sesión | Cierre de sesión desde el menú de perfil del sidebar y limpieza de sesión | 1 | Antony Yauri | Done |
+| US-01 | Registro de cuidador administrador | T-04 | Gestión de perfil de usuario | Edición de datos personales y credenciales del cuidador mediante modal y API | 1 | Piero Razuri | Done |
+| US-19 | Activar suscripción | T-05 | Selección de plan de suscripción | Estado inicial en Plan Free y selección/activación de plan de suscripción | 1 | Emily Arroyo | Done |
+
+
+#### <a name="sprint_3_dev_evidence"></a>5.2.4.4. Development Evidence for Sprint Review.
+
+| Repository | Branch | Commit Ids | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|------------|----------------|---------------------|---------------------|
+| famicare-backend | feature/backend-desplegado | 42f4963 | chore(deploy): add Dockerfile and environment variables for Render deployment |  | 29/11/2026 |
+| famicare-backend | feature/iam-new-features | 9b9be3c | feat(iam): implement user profile update command and token refresh |  | 29/11/2026 |
+| famicare-backend | feature/iam-user-domain | 33b0457 | feat(iam): implement user aggregate and jpa repositories |  | 29/11/2026 |
+| famicare-backend | feature/bounded-iam | 8bbc55a | feat(iam): implement bcrypt hashing service and spring user details service |  | 29/11/2026 |
+| famicare-backend | feature/iam-rest-resources | fd433ba | feat(iam): expose authentication and user rest endpoints |  | 28/11/2026 |
+| famicare-backend | feature/iam-rest-resources | c7ae624 | feat(iam): add user assemblers |  | 28/11/2026 |
+| famicare-backend | feature/iam-rest-resources | 7cb0ce4 | feat(iam): add sign-up and sign-in assemblers |  | 28/11/2026 |
+| famicare-backend | feature/iam-infrastructure-jwt | 2def903 | feat(iam): configure stateless spring security filter chain and bearer openapi |  | 28/11/2026 |
+| famicare-backend | feature/iam-infrastructure-jwt | 9c541f4 | feat(iam): implement jwt validation service |  | 28/11/2026 |
+| famicare-backend | feature/bounded-iam | 29725fd | feat(iam): define user and role application service contracts |  | 28/11/2026 |
+| famicare-backend | feature/bounded-iam | d2cc4b5 | feat(iam): add sign-up, sign-in and password reset commands, queries and events |  | 28/11/2026 |
+
+#### <a name="sprint_4_exec_evidence"></a>5.2.4.5. Execution Evidence for Sprint Review.
+
+Aquí se presentan evidencias de la ejecución de los componentes desarrollados durante el Sprint 4.
+
+**Landing Page - Sección principal**
+![landing_main.png](assets/readme/sprint/landing_main.png)
+
+**Landing Page - Sección informativa**
+![landing_screens.png](assets/readme/sprint/landing_screens.png)
+
+**Landing Page - Sección de Planes**
+![landing_plans.png](assets/readme/sprint/landing_plans.png)
+
+**Landing Page - Sección de About the Team**
+![landing_team.png](assets/readme/sprint/landing_team.png)
+
+**Web App Dashboard**
+![dashboard.png](assets/readme/sprint/dashboard.png)
+
+**Web App Sign-in**
+![web_login.png](assets/readme/sprint/web_login.png)
+
+**Web App Sign-up**
+![web_signup.png](assets/readme/sprint/web_signup.png)
+
+**Endpoint de Autenticación (IAM) en Swagger**
+![swagger_auth.png](assets/readme/sprint/swagger_auth.png)
+
+#### <a name="sprint_4_services_docs"></a>5.2.4.6. Services Documentation Evidence for Sprint Review.
+Durante el Sprint 4, se consolidó la documentación de los Web Services utilizando OpenAPI (Swagger). El alcance de este Sprint comprendió la documentación de los endpoints de los Bounded Contexts del backend. La documentación se encuentra desplegada y accesible públicamente a través de la interfaz Swagger UI del servicio desplegado en Render.
+
+La especificación OpenAPI completa puede consultarse en los siguientes enlaces:
+
+- **Swagger UI (documentación):** [https://famicare-backend.onrender.com/swagger-ui/index.html](https://famicare-backend.onrender.com/swagger-ui/index.html)
+- **Especificación OpenAPI (JSON):** [https://famicare-backend.onrender.com/api-docs](https://famicare-backend.onrender.com/api-docs)
+
+En cuanto a la arquitectura de Web Services, esta se mantuvo estable conforme a la documentación Swagger detallada en el Sprint 3, enfocándose los esfuerzos en el consumo de dichas APIs desde el Frontend.
+
+#### <a name="sprint_4_deployment_evidence"></a>5.2.4.7. Software Deployment Evidence for Sprint Review.
+
+El despliegue del Sprint 4 se realizó de esta manera:
+
+| Componente | Proveedor | Tecnología | URL |
+|---|---|---|---|
+| Web Services (Backend) | Render | Docker · ASP.NET Core | https://famicare-backend.onrender.com/swagger-ui/ |
+| Web Application (Frontend) | GitHub Pages | Angular | https://shorturl.at/rmyEY |
+| Base de datos | Render | PostgreSQL | Conexión privada |
+| Landing Page | GitHub Pages | GitHub Pages | https://upc-pre-202620-1asi0729-7729-serenia.github.io/Famicare-Landing-Page/ |
+
+#### <a name="sprint_4_collab_insights"></a>5.2.4.8. Team Collaboration Insights during Sprint.
+
+Durante el Sprint 4, el equipo distribuyó el desarrollo del backend bajo una arquitectura modular por Landing Page, Bounded Contexts y Front/Back.
+
+![tci_sprint4.png](assets/readme/sprint/tci_sprint4.png)
+
+### Identificación de integrantes
+
+| Username (GitHub) | Nombre |
+| :--- | :--- |
+| Em2920 | Arroyo Gonzales, Emily Juliette |
+| THECOMAX | Atoche Gonzales, Nicolas Fernando |
+| JuanSEstupinan | Estupiñan Olortegui, Juan Sebastián |
+| PieroR29 | Razuri Ucañan, Piero Alejandro |
+| KazeKesh | Yauri Barrios, Antony David |
+
+## 5.3. Validation Interviews
+Con la Landing Page y Aplicación de FamiCare desplegadas, hemos diseñado estas preguntas para las entrevistas de validación que haremos a nuestros usuarios mientras prueban un prototipo.
+
+### 5.3.1. Diseño de entrevistas
+**1: Validación de la Landing Page**
+1.	¿Cuál es tu primera impresión de nuestra página web? 
+2.	¿Cómo visualizas el diseño de la página (colores, fuentes, etc.)? 
+3.	¿Qué tanta confianza te transmite nuestra página?
+4.	¿Crees que la información de la aplicación vertida en esta página es más que suficiente? 
+5.	En la escala de 1 al 10 ¿Cómo puntuarías la Landing Page?
+
+**Bloque 2: Validación de la Aplicación Web**
+**Segmento 1: Adulto mayor**
+
+-	Al mirar el Dashboard ¿Cómo ves la información que se proporciona?
+
+-	¿Qué opinas de la función de ubicación GPS y zonas seguras?
+
+-	¿Crees que tus cuidadores tendrán dificultades para seguir tu actividad en esta página?
+
+-	Del 1 al 10 ¿Qué tan útil es nuestra aplicación para usted?
+
+**Segmento 2: Cuidador**
+
+-	Al mirar el Dashboard ¿Cómo ves la información que se proporciona?
+
+-	¿Qué tan útil es para usted como cuidador(a) las funciones de nuestra aplicación?
+
+-	¿Qué le parecen las opciones para establecer, activar y desactivar zonas seguras?
+
+-	¿Cómo le ayudaría a diario a su cuidado de su adulto mayor?
+
+-	¿Qué le parece la función de invitar cuidadores para que puedan apoyar a el(la) adulto(a) mayor?
+
+-	Del 1 al 10 ¿Qué tan útil es para usted nuestra aplicación?
+
+### 5.3.2. Registro de entrevistas
+
+#### Segmento 1: Adulto mayor.
+**Entrevista 1**
+
+Betty
+
+**Enlace de la entrevista:** [https://shorturl.at/gUJeu](https://shorturl.at/gUJeu)
+
+**Resumen:**
+Aquí Betty considera que el landing page es legible, claro y bien estructurado, destacando la accesibilidad de sus planes y la facilidad para crear una red de apoyo familiar. Califica esta primera sección con un 9 sobre 10.
+Durante la demostración de web app, se presentan el rastreo GPS en tiempo real mediante la pulsera vinculada, las zonas seguras, el sistema de alertas ante salidas de zona o emergencias, la gestión de cuidadores y el monitoreo de actividad. Lo que más le llama la atención al entrevistado es la pulsera con ubicación en tiempo real, ya que le permitiría evitar extravíos y dar tranquilidad a sus hijos. Considera que los radios de las zonas seguras son adecuados, ve muy cómoda la propuesta incluso ante problemas de salud propios de la edad y afirma que la recomendaría a sus amistades. Tras conocer el funcionamiento completo de la plataforma y el dispositivo, el adulto mayor califica la aplicación con un 10 sobre 10.
+
+#### Segmento 2: Cuidador
+**Entrevista 1**
+
+Luciana E.
+
+**Enlace de la entrevista:** [https://shorturl.at/7dUML](https://shorturl.at/7dUML)
+
+**Resumen:**
+La cuidadora destaca que la paleta de colores resulta agradable, la tipografía y el tamaño de letra son cómodos y legibles, y la información se entiende con claridad. También considera que los precios de los planes son accesibles y rentables en relación con los beneficios ofrecidos. Califica esta primera sección con un 9 sobre 10. Durante el recorrido de la aplicación, se muestran el rastreo GPS en tiempo real, la configuración de zonas seguras (con nombre, dirección exacta y radio), el sistema de alertas clasificadas, el control de actividades y rutinas, y la red de cuidado para sumar a otros cuidadores o familiares. También resalta que la plataforma integra en un solo lugar todo lo que necesita para su labor diaria, brindándole mayor tranquilidad gracias a las zonas seguras y a la clasificación de alertas. Asimismo, valora positivamente la opción de invitar a familiares para distribuir roles y ampliar la protección del adulto mayor. Y tras conocer el funcionamiento completo de la aplicación, la cuidadora le otorga una calificación general de 9 sobre 10 y afirma que sin duda la usaría en su rutina diaria.
+
+### 5.3.3. Evaluaciones según heurísticas
+
+Esta sección contiene el proceso de evaluación de las sesiones de validación basado en heurísticas, considerando heurísticas de usabilidad, arquitectura de información e Inclusive Design. 
+
+#### UX Heuristics & Principles Evaluation
+
+**App a evaluar:**
+Famicare - Web Platform / Frontend y Landing Page
+
+**Tareas:**
+El alcance de esta evaluación incluye la revisión de la usabilidad de las siguientes tareas en FamiCare:
+1. Exploración inicial de propuesta de valor, planes y registro desde la Landing Page.
+2. Configuración inicial: asignación del perfil del adulto mayor y vinculación de la pulsera IoT mediante código.
+3. Monitoreo de ubicación GPS en tiempo real y creación/gestión de zonas seguras en el mapa.
+4. Identificación, filtrado y gestión de alertas en el Dashboard y en el Centro de alertas y eventos.
+5. Consulta de actividad/rutinas, administración de la Red de cuidado y verificación del plan de suscripción.
+
+**Escala de severidad:**
+Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
+
+| Nivel | Descripción |
+| :--- | :--- |
+| **1** | Problema superficial: puede ser fácilmente superado por el usuario o ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo. |
+| **2** | Problema menor: puede ocurrir un poco más frecuentemente o es un poco más difícil de superar para el usuario. Se le debería asignar una prioridad baja para el siguiente release. |
+| **3** | Problema mayor: ocurre frecuentemente o los usuarios no son capaces de resolverlos. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
+| **4** | Problema muy grave: un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
+
+**Resumen:**
+
+| # | Problema | Escala de severidad | Heurística/Principio violada(o) |
+| :--- | :--- | :--- | :--- |
+| 1 | Contradicción visual en el *Dashboard*: se muestra simultáneamente que el adulto mayor "está seguro" y una alerta activa de "Salida de zona segura". | 3 | Usability: Visibilidad del estado del sistema |
+| 2 | Flujo de *onboarding* fragmentado entre asignar adulto mayor y vincular pulsera, sumado a un campo de edad prellenado con un valor por defecto (`74`). | 3 | Usability: Prevención de errores / Eficiencia de uso |
+| 3 | Las alertas en el *Centro de alertas y eventos* omiten la fecha, la ubicación exacta del incidente y acciones rápidas de contacto directo. | 3 | Information Architecture: Is it usable? |
+| 4 | Inconsistencia de nombres y precios de suscripción entre la Landing Page y la aplicación. | 2 | Usability: Consistencia y estándares |
+| 5 | Al crear una *Zona segura*, el mapa queda oscurecido bajo el panel lateral, impidiendo previsualizar en tiempo real el alcance del radio en metros. | 2 | Usability: Relación entre el sistema y el mundo real |
+| 6 | Ausencia de controles de escalado tipográfico para adultos mayores y falta de exportación de reportes en el módulo de Alertas y eventos. | 2 | Usability: Flexibilidad y eficiencia de uso |
+
+**Descripción de Problemática:**
+
+**Problema 1: Contradicción de estado entre la tarjeta principal y el panel de alertas en el Dashboard.**
+-   **Severidad:** 3
+-   **Heurística violada:** Usabilidad - Visibilidad del estado del sistema
+-   **Problema:** En el Panel General (Inicio), el encabezado indica "Todo está tranquilo con Elena esta mañana" y la tarjeta de estado muestra en verde "Elena está segura — Dentro de la zona segura · Casa de Elena". Sin embargo, en la misma pantalla, el menú lateral marca una notificación pendiente en Alertas y la tarjeta inferior derecha muestra "Alerta reciente: Salida de zona segura — Requiere atención". Esta incoherencia visual puede generar confusión en el cuidador sobre si el adulto mayor realmente se encuentra a salvo o fuera de perímetro.
+-   **Recomendación:** Sincronizar el estado global del Dashboard con la cola de alertas sin resolver. Mientras exista una alerta crítica o de salida de zona en estado *Pendiente*, la tarjeta principal debe cambiar dinámicamente a un estado de advertencia o alerta activa hasta que el cuidador la marque como atendida.
+
+**Problema 2: Flujo de configuración inicial fragmentado y campo de edad prellenado por defecto.**
+-   **Severidad:** 3
+-   **Heurística violada:** Usabilidad - Prevención de errores / Eficiencia de uso
+-   **Problema:** Al ingresar por primera vez, el sistema exige asignar un adulto mayor y vincular una pulsera IoT para desbloquear el mapa y el monitoreo. Durante las pruebas, se observó que el formulario "Asignar adulto mayor" viene precargado con el valor 74 en el campo de edad en lugar de un placeholder, obligando a borrarlo manualmente para ingresar la edad real. Además, tras guardar el perfil, la interfaz redirige a Red de cuidado en vez de continuar automáticamente al paso de vinculación del dispositivo, obligando al usuario a buscar la pestaña Dispositivos por su cuenta.
+-   **Recomendación:** Dejar vacío el campo de edad usando un texto guía para evitar registros erróneos por omisión, e integrar ambos pasos en un asistente guiado (*wizard* de 2 pasos: 1. Perfil del adulto mayor → 2. Vincular pulsera IoT) coherente con los tres pasos prometidos en la Landing Page.
+
+**Problema 3: Falta de contexto espacio-temporal y acciones rápidas en el listado de alertas.**
+-   **Severidad:** 3
+-   **Heurística violada:** Arquitectura de la Información - Is it usable?
+-   **Problema:** Aunque la cuidadora entrevistada valoró positivamente la clasificación por categorías (Emergencias SOS, Salida de zona, Batería baja, Inactividad), cada registro en Alertas y eventos muestra únicamente el título, una descripción genérica ("El adulto mayor salió de la zona segura 'Casa'") y la hora (01:13 p. m.), sin indicar la fecha, la dirección exacta o distancia fuera del perímetro, ni ofrecer botones de respuesta rápida para llamar al adulto mayor o notificar a los demás integrantes de la red de cuidado.
+-   **Recomendación:** Enriquecer la tarjeta de cada alerta incluyendo fecha completa, dirección aproximada de detección y un botón de acción rápida (ej. "Llamar" o "Avisar a red de cuidado") junto a "Ver detalle", reduciendo los clics necesarios en situaciones de urgencia.
+
+**Problema 4: Inconsistencia de nomenclatura y tarifas entre la Landing Page y la aplicación web.**
+-   **Severidad:** 2
+-   **Heurística violada:** Usabilidad - Consistencia y estándares
+-   **Problema:** En la Landing Page, la tabla de precios presenta tres opciones: Plan Free, Plan Plus y Plan Premium. No obstante, dentro de la aplicación web, tanto la barra lateral como la vista Cuenta y suscripción muestran el plan activo bajo el nombre Familiar Plus (10 cuidadores) con una tarifa de S/ 18.99/mes, generando discrepancia en nombre y monto respecto a lo ofertado antes del registro.
+-   **Recomendación:** Estandarizar el catálogo de planes y precios desde una única fuente de datos compartida entre la Landing Page y el módulo de suscripciones de la aplicación para garantizar exactitud comercial y confianza del usuario.
+
+**Problema 5: Previsualización oculta del perímetro en el mapa al configurar zonas seguras.**
+-   **Severidad:** 2
+-   **Heurística violada:** Usabilidad - Relación entre el sistema y el mundo real
+-   **Problema:** Durante la entrevista con el adulto mayor, surgió la duda sobre si los radios configurados (180 m o 300 m) resultaban demasiado cortos en relación con las calles reales del entorno. Al abrir el panel lateral *"Crear zona segura"*, el mapa de fondo queda cubierto por una capa oscura semiopaca y el círculo de cobertura no se actualiza visualmente sobre las manzanas mientras el usuario ajusta el deslizador de radio.
+-   **Recomendación:** Eliminar el oscurecimiento del mapa cuando el panel lateral de creación/edición de zonas seguras esté abierto y renderizar dinámicamente el círculo verde del radio en tiempo real sobre el mapa conforme se ingresa la dirección o se desliza la distancia en metros.
+
+**Problema 6: Falta de ajustes de accesibilidad tipográfica y asimetría en exportación de datos.**
+-   **Severidad:** 2
+-   **Heurística violada:** Usabilidad - Flexibilidad y eficiencia de uso
+-   **Problema:** Si bien ambos entrevistados encontraron legible la Landing Page, dentro de la aplicación web los indicadores técnicos secundarios (coordenadas GPS, última sincronización, nivel de sensibilidad y estados de tarjetas) emplean tipografía pequeña de bajo contraste, y el menú lateral solo ofrece cambio de tema e idioma, sin controles de tamaño de letra pensados para adultos mayores o cuidadores con presbicia. Asimismo, mientras Actividad y salud incorpora un botón "Exportar PDF", el Centro de alertas y eventos carece de exportación de historial.
+-   **Recomendación:** Añadir un selector de tamaño de fuente accesible en el perfil o barra lateral y habilitar un botón "Exportar historial (PDF/CSV)" en Alertas y eventos para que las familias y cuidadores puedan compartir registros de incidentes con personal médico.
+
+## 5.4. Video About the Product
+El video About-the-Product posee por objetivo documentar de forma audiovisual la propuesta de valor de FamiCare. El video ha sido publicado tanto en las plataformas de Microsoft Stream como en YouTube. A su vez, se ha incorporado el video en el reporte.
+
+### 5.4.1. Objetivo del video
+El objetivo del video es presentar a FamiCare como una plataforma digital e IoT capaz de acompañar y monitorear de manera preventiva la ubicación y el bienestar diario de los adultos mayores, brindando tranquilidad a sus familias sin comprometer su autonomía. Además, busca dar a conocer esta solución a cuidadores familiares, cuidadores formales y hogares que necesitan coordinar una red de cuidado colaborativa y actuar con rapidez ante posibles emergencias.
+
+### 5.4.2. Resumen del contenido
+El video inicia con una introducción a la problemática del cuidado y la seguridad de los adultos mayores en entornos urbanos, destacando la incertidumbre que enfrentan los cuidadores cuando no pueden acompañarlos presencialmente y la necesidad de herramientas discretas que preserven su independencia.
+<br> A continuación, se presenta la plataforma FamiCare, mostrando sus principales características y funcionalidades, incluyendo el registro de cuidadores y redes de cuidado colaborativas, la vinculación de dispositivos IoT mediante código de emparejamiento, la visualización de la ubicación en tiempo real sobre mapas interactivos, la configuración de zonas seguras, la consulta del historial de ubicaciones y reportes de actividad, así como la generación de alertas tempranas ante salidas de zona segura, batería baja, inactividad prolongada o activación del botón de pánico.
+
+### 5.4.3. Registro de video
+| Elemento                  | Detalle                                                                                                                                                 |
+|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Título del video          | `upc-pre-202610-1asi0729-1asi0729-serenia-about-the-product`                                                                                          |
+| Plataforma de publicación | Microsoft Stream y YouTube                                                                                                                 |
+| URL Microsoft Stream      | [https://shorturl.at/YKtuT](https://shorturl.at/YKtuT)                                                                                                                               |
+| URL Youtube               | [https://shorturl.at/wwJBO](https://shorturl.at/wwJBO)                                                                                                                              |
+| Duración                  | 04:53 min                                                                                                                                               |
+| Fecha de publicación | 30/11/2026                                                                                                                                              |
+
+### 5.4.4. Evidencia fotográfica del video
+La siguiente captura corresponde al Video About-the-Product publicado para el cierre TF:
+
+<p align="left">
+   <img src="/assets/readme/about_the_product_famicare.png">
+</p>
