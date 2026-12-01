@@ -27,9 +27,9 @@ Los repositorios asociados a los productos desarrollados son los siguientes:
 
 | **Producto** | **URL del repositorio en GitHub** |
 |---|---|
-| Landing Page | [Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) |
-| Web Services (RESTful API — DDD) | [Famicare-Backend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend) |
-| Frontend Web Applications | [Famicare-Frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Frontend) |
+| Landing Page | [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) |
+| Web Services (RESTful API — DDD) | [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend) |
+| Frontend Web Applications | [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Frontend) |
 
 ### GitFlow
 
@@ -51,12 +51,12 @@ El proyecto establece convenciones de nomenclatura y estilo de código con el ob
 
 | Tecnología | Guía / referencia | Convenciones principales |
 |---|---|---|
-| HTML | [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) | Uso de HTML semántico, indentación consistente y atributos en minúsculas. |
-| CSS | [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) | Nombres descriptivos, organización consistente de estilos y uso de minúsculas. |
-| TypeScript | [Angular Style Guide](https://angular.dev/style-guide) | camelCase para variables y métodos, PascalCase para clases y componentes, nombres descriptivos en inglés. |
-| Java | [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) | camelCase para variables y métodos, PascalCase para clases e interfaces y nombres descriptivos en inglés. |
-| Gherkin | [Gherkin Reference](https://cucumber.io/docs/gherkin/reference/) | Estructuración de escenarios mediante Feature, Scenario, Given, When y Then. |
-| Spring Boot | [Spring Boot Documentation](https://docs.spring.io/spring-boot/) | Organización del proyecto mediante las convenciones y anotaciones proporcionadas por Spring Boot. |
+| HTML | [https://google.github.io/styleguide/htmlcssguide.html](https://google.github.io/styleguide/htmlcssguide.html) | Uso de HTML semántico, indentación consistente y atributos en minúsculas. |
+| CSS | [https://google.github.io/styleguide/htmlcssguide.html](https://google.github.io/styleguide/htmlcssguide.html) | Nombres descriptivos, organización consistente de estilos y uso de minúsculas. |
+| TypeScript | [https://angular.dev/style-guide](https://angular.dev/style-guide) | camelCase para variables y métodos, PascalCase para clases y componentes, nombres descriptivos en inglés. |
+| Java | [https://google.github.io/styleguide/javaguide.html](https://google.github.io/styleguide/javaguide.html) | camelCase para variables y métodos, PascalCase para clases e interfaces y nombres descriptivos en inglés. |
+| Gherkin | [https://cucumber.io/docs/gherkin/reference/](https://cucumber.io/docs/gherkin/reference/) | Estructuración de escenarios mediante Feature, Scenario, Given, When y Then. |
+| Spring Boot | [https://docs.spring.io/spring-boot/](https://docs.spring.io/spring-boot/) | Organización del proyecto mediante las convenciones y anotaciones proporcionadas por Spring Boot. |
 
 ### Naming Conventions
 
@@ -77,7 +77,7 @@ Actualmente, la solución contempla el despliegue de la **Landing Page** y la **
 
 ### Landing Page
 
-La Landing Page se encuentra alojada en el repositorio [Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) y su publicación se realiza mediante GitHub Pages.
+La Landing Page se encuentra alojada en el repositorio [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) y su publicación se realiza mediante GitHub Pages.
 
 Los pasos generales para realizar el despliegue son:
 
@@ -110,7 +110,7 @@ git push
 7. GitHub Pages genera y publica la versión disponible de la Landing Page mediante una URL pública.
 
 ### Frontend Web Application
-La Frontend Web Application se encuentra alojada en el repositorio [Famicare-Frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Frontend) y utiliza Angular y TypeScript para su desarrollo.
+La Frontend Web Application se encuentra alojada en el repositorio [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Frontend) y utiliza Angular y TypeScript para su desarrollo.
 
 Los pasos generales para realizar el despliegue son:
 
@@ -805,9 +805,9 @@ El desarrollo se gestionó en dos repositorios independientes: Famicare-Backend 
 
 | **Producto** | **URL del repositorio en GitHub** |
 |---|---|
-| Landing Page | [Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) |
-| Web Services (RESTful API — DDD) | [Famicare-Backend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend) |
-| Frontend Web Applications | [famicare-app-frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/famicare-app-frontend) |
+| Landing Page | [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Landing-Page) |
+| Web Services (RESTful API — DDD) | [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/Famicare-Backend) |
+| Frontend Web Applications | [https://github.com/upc-pre-202620-1asi0729-7729-Serenia/famicare-app-frontend](https://github.com/upc-pre-202620-1asi0729-7729-Serenia/famicare-app-frontend) |
 
 ### Identificación de integrantes
 
