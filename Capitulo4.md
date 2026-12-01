@@ -166,7 +166,7 @@ Definen el camino ideal (*Happy Path*) y las rutas alternativas de excepción (*
 
 El prototipo interactivo de alta fidelidad fue desarrollado en **Figma**, simulando las transiciones de la Web Application y el flujo de navegación entre la Landing Page y los módulos de monitoreo, geocercas, dispositivos y suscripción.
 ![Prototype_123421.png](./assets/readme/Prototype_123421.png)
-* **Enlace al video de navegación:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202223405_upc_edu_pe/IQBaoUh8sEdoTqs4oqR7K4oQAafWpgzV6Qc7MeckEhWoV5k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6SSDuy](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202223405_upc_edu_pe/IQBaoUh8sEdoTqs4oqR7K4oQAafWpgzV6Qc7MeckEhWoV5k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6SSDuy)
+* **Enlace al video de navegación:** [https://shorturl.at/IAvps](https://shorturl.at/IAvps)
 
 
 ## <a name="domain_driven_software_architecture"></a>4.6. Domain-Driven Software Architecture
