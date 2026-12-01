@@ -249,7 +249,7 @@ perfil, ingresando la información solicitada por el sistema.
 El siguiente video presenta la ejecución y navegación de las funcionalidades desarrolladas
 durante el Sprint 1:
 
-[Video de demostracion.mp4](assets/readme/sprint/Video%20de%20demostracion.mp4)
+[https://shorturl.at/IAvps](https://shorturl.at/IAvps)
 
 #### <a name="sprint_1_services_docs"></a>5.2.1.6. Services Documentation Evidence for Sprint Review
 
