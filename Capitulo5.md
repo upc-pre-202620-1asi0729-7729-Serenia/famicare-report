@@ -1081,3 +1081,30 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 -   **Heurística violada:** Usabilidad - Flexibilidad y eficiencia de uso
 -   **Problema:** Si bien ambos entrevistados encontraron legible la Landing Page, dentro de la aplicación web los indicadores técnicos secundarios (coordenadas GPS, última sincronización, nivel de sensibilidad y estados de tarjetas) emplean tipografía pequeña de bajo contraste, y el menú lateral solo ofrece cambio de tema e idioma, sin controles de tamaño de letra pensados para adultos mayores o cuidadores con presbicia. Asimismo, mientras Actividad y salud incorpora un botón "Exportar PDF", el Centro de alertas y eventos carece de exportación de historial.
 -   **Recomendación:** Añadir un selector de tamaño de fuente accesible en el perfil o barra lateral y habilitar un botón "Exportar historial (PDF/CSV)" en Alertas y eventos para que las familias y cuidadores puedan compartir registros de incidentes con personal médico.
+
+## 5.4. Video About the Product
+El video About-the-Product posee por objetivo documentar de forma audiovisual la propuesta de valor de FamiCare. El video ha sido publicado tanto en las plataformas de Microsoft Stream como en YouTube. A su vez, se ha incorporado el video en el reporte.
+
+### 5.4.1. Objetivo del video
+El objetivo del video es presentar a FamiCare como una plataforma digital e IoT capaz de acompañar y monitorear de manera preventiva la ubicación y el bienestar diario de los adultos mayores, brindando tranquilidad a sus familias sin comprometer su autonomía. Además, busca dar a conocer esta solución a cuidadores familiares, cuidadores formales y hogares que necesitan coordinar una red de cuidado colaborativa y actuar con rapidez ante posibles emergencias.
+
+### 5.4.2. Resumen del contenido
+El video inicia con una introducción a la problemática del cuidado y la seguridad de los adultos mayores en entornos urbanos, destacando la incertidumbre que enfrentan los cuidadores cuando no pueden acompañarlos presencialmente y la necesidad de herramientas discretas que preserven su independencia.
+<br> A continuación, se presenta la plataforma FamiCare, mostrando sus principales características y funcionalidades, incluyendo el registro de cuidadores y redes de cuidado colaborativas, la vinculación de dispositivos IoT mediante código de emparejamiento, la visualización de la ubicación en tiempo real sobre mapas interactivos, la configuración de zonas seguras, la consulta del historial de ubicaciones y reportes de actividad, así como la generación de alertas tempranas ante salidas de zona segura, batería baja, inactividad prolongada o activación del botón de pánico.
+
+### 5.4.3. Registro de video
+| Elemento                  | Detalle                                                                                                                                                 |
+|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Título del video          | `upc-pre-202610-1asi0729-1asi0729-serenia-about-the-product`                                                                                          |
+| Plataforma de publicación | Microsoft Stream y YouTube                                                                                                                 |
+| URL Microsoft Stream      | [https://shorturl.at/YKtuT](https://shorturl.at/YKtuT)                                                                                                                               |
+| URL Youtube               | [https://shorturl.at/wwJBO](https://shorturl.at/wwJBO)                                                                                                                              |
+| Duración                  | 04:53 min                                                                                                                                               |
+| Fecha de publicación | 30/11/2026                                                                                                                                              |
+
+### 5.4.4. Evidencia fotográfica del video
+La siguiente captura corresponde al Video About-the-Product publicado para el cierre TF:
+
+<p align="left">
+   <img src="/assets/readme/about_the_product_famicare.png">
+</p>
